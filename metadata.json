@@ -1,0 +1,6 @@
+{
+  "name": "Skyglass Firestick",
+  "description": "Your premium home streaming setup, simplified with the Amazon Fire TV Stick 4K and helper support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
